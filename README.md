@@ -1,16 +1,22 @@
-# femmeapplication
+# Calendrier féminin
 
-A new Flutter project.
+Application mobile Flutter de suivi du cycle. Projet d'apprentissage, avril 2025.
 
-## Getting Started
+- Calendrier avec les jours du cycle
+- Durée du cycle et des règles réglables
+- Date de la prochaine période calculée
+- Rappels par notification sur le téléphone
 
-This project is a starting point for a Flutter application.
+**Technologies :** Flutter, Dart, `table_calendar`, `flutter_local_notifications`.
 
-A few resources to get you started if this is your first Flutter project:
+## Lancer l'application
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```bash
+git clone https://github.com/lahmarons/suivie-cycle.git
+cd suivie-cycle
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Les dates sont des estimations calculées à partir de la durée du cycle. L'application ne donne pas
+d'avis médical.
